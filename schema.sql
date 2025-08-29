@@ -1,0 +1,10 @@
+DROP TABLE IF EXISTS user;
+
+CREATE TABLE user (
+    userid INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) UNIQUE,
+    email VARCHAR(60) UNIQUE,
+    password VARCHAR(50) NOT NULL,
+    created_date DATETIME DEFAULT CURRENT_TIMESTAMP,
+    custom_date DATETIME
+);
